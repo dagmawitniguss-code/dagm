@@ -1,0 +1,99 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling with full-page background image */
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background-image: url("pic10.jpg"); /* your uploaded image */
+  background-size: cover;       /* cover entire viewport */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat; /* prevent tiling */
+  background-attachment: fixed; /* stays fixed when scrolling */
+  scroll-behavior: smooth;
+}
+
+/* Navigation bar */
+nav {
+  margin-top: 20px;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Nav buttons container */
+.nav-buttons {
+  display: flex;
+  gap: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Buttons styling */
+.btn {
+  display: inline-block;
+  background: #8B4513; /* semi-transparent hunter green */
+  color: #ffffff;                    /* white text */
+  padding: 12px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bolder;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: #f2f2f2;
+  color: #355E3B;   /* optional: change text color on hover */
+  transform: translateY(-3px);
+}
+
+/* Welcome text */
+
+dagi {
+   margin-left: 20px;
+    color: #FAF9F6;           /* Light text for contrast */
+    text-align: center;
+    padding: 80px 20px;       /* Top-bottom, left-right padding */
+    font-family: 'Arial', sans-serif;
+}
+
+.dagi h1 {
+    font-size: 5em;           /* Makes the heading much larger */
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;      /* Slight spacing for elegance */
+     
+    color: #FAF9F6;           /* Light color for contrast on brown */
+}
+
+.dagi p {
+    font-size: 18px;
+    margin: 10px 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.dagi .logo {
+    margin-top: 40px;
+}
+
+.dagi .logo-box img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;    
+    object-fit: cover;        
+     margin-left: 550px;
+    transition: transform 0.3s ease;
+}
+
+.dagi .logo-box img:hover {
+    transform: scale(1.05);    /* Slight zoom on hover */
+}
